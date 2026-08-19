@@ -1,0 +1,7 @@
+[
+{"claim_id":9,"claim_date":"2024-07-15","claim_amount":62000,"claim_status":"Approved","incident_date":"2024-07-12","policy_number":"POL-2024-009","customer_name":"Divya Sharma","plan_name":"Health Shield Basic"},
+{"claim_id":10,"claim_date":"2024-07-20","claim_amount":95000,"claim_status":"Pending","incident_date":"2024-07-18","policy_number":"POL-2024-010","customer_name":"Rahul Mehta","plan_name":"Home Guard"},
+{"claim_id":11,"claim_date":"2024-08-01","claim_amount":150000,"claim_status":"Approved","incident_date":"2024-07-30","policy_number":"POL-2024-011","customer_name":"Sneha Pillai","plan_name":"Life Secure Term"},
+{"claim_id":12,"claim_date":"2024-08-05","claim_amount":40000,"claim_status":"Rejected","incident_date":"2024-08-03","policy_number":"POL-2024-012","customer_name":"Vikram Singh","plan_name":"Motor Protect"},
+{"claim_id":13,"claim_date":"2024-08-10","claim_amount":110000,"claim_status":"Approved","incident_date":"2024-08-08","policy_number":"POL-2024-013","customer_name":"Priya Nair","plan_name":"Health Shield Premium"}
+]
